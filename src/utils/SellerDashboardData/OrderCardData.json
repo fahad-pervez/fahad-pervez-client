@@ -1,0 +1,26 @@
+[
+    {
+      "id": "allCount",
+      "title": "Total Orders",
+      "value": 1243,
+      "status": "This month"
+    },
+    {
+      "id": "pendingCount",
+      "title": "Pending Orders",
+      "value": 24,
+      "status": "Need Action"
+    },
+    {
+      "id": "completeCount",
+      "title": "Complete Order",
+      "value": 34558,
+      "status": "Delivered"
+    },
+    {
+      "id": "cancelCount",
+      "title": "Cancelled Order",
+      "value": 16,
+      "status": "All time"
+    }
+  ]
